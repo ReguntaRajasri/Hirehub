@@ -1,4 +1,4 @@
-<img width="1016" height="679" alt="Screenshot 2026-12-19 121152" src="https://github.com/user-attachments/assets/c963b1e2-f23d-42d1-9d10-ced9bf4063a3" /><img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ac60c0af-b359-4a0e-ae6c-809fbc362959" /><img width="1011" height="686" alt="Screenshot 2026-12-19 121001" src="https://github.com/user-attachments/assets/2049ad00-e795-4158-8d5b-0a4a97442b75" /><img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6b9b3d36-81f3-4ce2-97e5-c246c6a7e719" /><img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/196957cd-c26a-4ba7-8283-7906da3d27fa" /># HireHub
+# HireHub
 
 HireHub is a MERN job portal that connects job seekers and recruiters in one place. Job seekers struggle to find relevant openings and to see where their applications stand, and recruiters lack a single place to publish jobs and manage applicants. HireHub lets candidates search and apply for jobs and track their status, lets recruiters post jobs and move applicants through a hiring pipeline, and gives an admin oversight of users and postings.
 
@@ -41,7 +41,7 @@ Built for the Frigga Cloud Labs Software Developer Intern technical assessment.
 The React app calls a REST API with the JWT in the `Authorization` header. Express routes pass requests through middleware to controllers, which use Mongoose models to read and write MongoDB
 
 https://drive.google.com/file/d/1JcPyOFPEhwun4CaCiVY_yfPn3BA_MGii/view?usp=drivesdk (architecture diagram of system)
-
+<img width="1016" height="679" alt="Screenshot 2026-12-19 121152" src="https://github.com/user-attachments/assets/c963b1e2-f23d-42d1-9d10-ced9bf4063a3" /><img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ac60c0af-b359-4a0e-ae6c-809fbc362959" />
 ```
 
 **Request flow:** route → (auth → authorize → validators → validate) → controller → model → response. Errors thrown anywhere, including async code, reach `middleware/error.js`, which returns consistent JSON: `{ success: false, message, errors? }`.
